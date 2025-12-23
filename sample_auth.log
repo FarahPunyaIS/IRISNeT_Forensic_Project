@@ -1,0 +1,22 @@
+2025-01-10 08:55:12 INFO System boot completed
+2025-01-10 09:01:03 INFO User admin logged in from 192.168.1.10
+2025-01-10 09:02:44 INFO User staff01 logged in from 192.168.1.20
+2025-01-10 09:05:19 WARNING Failed login attempt from 203.0.113.45
+2025-01-10 09:05:26 WARNING Failed login attempt from 203.0.113.45
+2025-01-10 09:05:34 WARNING Failed login attempt from 203.0.113.45
+2025-01-10 09:05:41 WARNING Failed login attempt from 203.0.113.45
+2025-01-10 09:06:02 WARNING Failed login attempt from 198.51.100.23
+2025-01-10 09:07:18 INFO User admin logged out
+2025-01-10 09:08:45 INFO User staff02 logged in from 192.168.1.30
+2025-01-10 09:10:11 WARNING Failed login attempt from 198.51.100.23
+2025-01-10 09:10:19 WARNING Failed login attempt from 198.51.100.23
+2025-01-10 09:10:27 WARNING Failed login attempt from 198.51.100.23
+2025-01-10 09:11:05 WARNING Multiple failed login attempts detected from 198.51.100.23
+2025-01-10 09:12:33 INFO User staff02 logged out
+2025-01-10 09:13:55 INFO User admin logged in from 192.168.1.10
+2025-01-10 09:14:10 WARNING Failed login attempt from 203.0.113.45
+2025-01-10 09:14:18 WARNING Failed login attempt from 203.0.113.45
+2025-01-10 09:14:26 WARNING Failed login attempt from 203.0.113.45
+2025-01-10 09:15:02 ALERT Possible brute force attack from 203.0.113.45
+2025-01-10 09:16:30 INFO User admin logged out
+2025-01-10 09:18:44 INFO System routine backup completed
